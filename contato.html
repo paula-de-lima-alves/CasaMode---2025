@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Contato — AutoCultura</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand"><a href="index.html">Auto Cultura</a></h1>
+      <button id="navToggle" class="nav-toggle" aria-label="Abrir menu">☰</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="historia.html">História</a>
+        <a href="tipos.html">Tipos</a>
+        <a href="tecnologia.html">Tecnologia</a>
+        <a href="contato.html" class="active">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h2>Sobre / Contato</h2>
+    <p>Projeto acadêmico desenvolvido por <strong>2NB.ADS</strong> (UniFecaf).</p>
+
+    <form id="contactForm" class="contact-form" onsubmit="return handleContact(event)">
+      <label>Nome
+        <input type="text" id="nome" required>
+      </label>
+
+      <label>E-mail
+        <input type="email" id="email" required>
+      </label>
+
+      <label>Mensagem
+        <textarea id="mensagem" rows="5" required></textarea>
+      </label>
+
+      <button type="submit">Enviar</button>
+      <p id="contactStatus" class="muted"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>2NB.ADS - UniFecaf</p>
+    </div>
+  </footer>
+</body>
+</html>
